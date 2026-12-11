@@ -2,6 +2,12 @@
 
 All notable changes to pCloud Vault are listed here. The project follows [Semantic Versioning](https://semver.org/). A release is published automatically when a merge to `main` carries a new version in `src-tauri/tauri.conf.json`.
 
+## [0.3.2]
+
+A maintenance release: libraries updated, with no change to how your files are stored.
+
+- **Up-to-date foundations:** Tauri 2.13 and the latest Rust and frontend libraries.
+
 ## [0.3.1]
 
 A maintenance release: every library is on its latest version, with no change to how your files are stored.
