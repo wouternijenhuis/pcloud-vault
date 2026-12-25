@@ -46,6 +46,6 @@ pnpm --dir frontend build
 
 ## Releases
 
-Maintainers bump `version` in `src-tauri/tauri.conf.json`, `package.json` and the workspace `Cargo.toml`, and add a `CHANGELOG.md` section. Merging to `main` then publishes the release automatically.
+Maintainers run `python3 scripts/app_version.py next`, which writes the new version (`YY.M.N`) to every file that carries it, and add a `CHANGELOG.md` section. Merging to `main` then publishes the release automatically.
 
 By contributing you agree that your contributions are licensed under the [GPL-3.0-only](LICENSE) license.

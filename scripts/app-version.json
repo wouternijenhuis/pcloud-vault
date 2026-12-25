@@ -1,0 +1,9 @@
+{
+  "files": [
+    {"path": "src-tauri/tauri.conf.json", "type": "json"},
+    {"path": "package.json", "type": "json"},
+    {"path": "frontend/package.json", "type": "json"},
+    {"path": "Cargo.toml", "type": "cargo"},
+    {"path": "Cargo.lock", "type": "cargo-lock", "crates": ["pcloud-vault", "vault-cli"]}
+  ]
+}

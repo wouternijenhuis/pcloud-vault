@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to pCloud Vault are listed here. The project follows [Semantic Versioning](https://semver.org/). A release is published automatically when a merge to `main` carries a new version in `src-tauri/tauri.conf.json`.
+All notable changes to pCloud Vault are listed here. From the release after 0.3.2, versions are the month of the release plus a counter: `YY.M.N`, such as `26.12.0`. A release is published automatically when a merge to `main` carries a new version in `src-tauri/tauri.conf.json`.
 
 ## [0.3.2]
 
