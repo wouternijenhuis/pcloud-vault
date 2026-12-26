@@ -1,6 +1,10 @@
 # Changelog
 
-All notable changes to pCloud Vault are listed here. From the release after 0.3.2, versions are the month of the release plus a counter: `YY.M.N`, such as `26.12.0`. A release is published automatically when a merge to `main` carries a new version in `src-tauri/tauri.conf.json`.
+All notable changes to pCloud Vault are listed here. From 26.12.0 on, versions are the month of the release plus a counter: `YY.M.N`, such as `26.12.0`. A release is published automatically when a merge to `main` carries a new version in `src-tauri/tauri.conf.json`.
+
+## [26.12.0]
+
+The first release with a date-based version number: 26.12 is December 2026. The app works the same as 0.3.2 and opens your existing vault as before.
 
 ## [0.3.2]
 
